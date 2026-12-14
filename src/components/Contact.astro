@@ -9,7 +9,9 @@ import { site } from '../site';
       <p>We are looking for a partner bank, grant and programme support, and people who know Rwanda's markets.</p>
     </div>
     <div class="act">
-      <a href={`mailto:${site.email}`} class="btn btn-forest mail">{site.emailLabel}</a>
+      {site.email
+        ? <a href={`mailto:${site.email}`} class="btn btn-forest mail">{site.email}</a>
+        : <a href={site.linkedin} rel="noopener" class="btn btn-forest mail">Message us on LinkedIn</a>}
       <span>Kigali, Rwanda</span>
     </div>
   </div>
