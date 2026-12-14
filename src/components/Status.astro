@@ -27,12 +27,12 @@ const milestones = [
       ))}
     </ol>
     <div class="founder">
-      <!-- TODO: replace with a real photo (public/elvis.jpg) -->
-      <div class="photo" role="img" aria-label="Photo of Kayonga Elvis to come">[PHOTO]</div>
+      <!-- Initials until a real photo is added (public/elvis.jpg, square, at least 400 px) -->
+      <div class="photo" aria-hidden="true">KE</div>
       <div class="bio">
         <h3>Kayonga Elvis</h3>
         <span class="role">Founder and Managing Director</span>
-        <p>[ONE OR TWO LINES ABOUT YOU: your background in procurement and why you started NiPay.]</p>
+        <p>Elvis works in procurement and software development in Kigali. He founded NIPAY Ltd in 2025 to give household shops restock credit that fits the way they already trade.</p>
         <a href={site.linkedin} rel="noopener">LinkedIn</a>
       </div>
     </div>
@@ -52,7 +52,7 @@ const milestones = [
   h3 { font-size: 18px; font-weight: 700; }
   .txt p { font-size: 15px; color: var(--moss); }
   .founder { margin-top: 16px; padding: 22px; border-radius: var(--radius); background: #fff; display: flex; flex-direction: column; gap: 14px; }
-  .photo { width: 88px; height: 88px; border-radius: 44px; background: var(--line); display: flex; align-items: center; justify-content: center; font-size: 11px; color: var(--moss); }
+  .photo { width: 88px; height: 88px; border-radius: 44px; background: var(--forest); display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 700; letter-spacing: -0.02em; color: var(--lime); }
   .bio { display: flex; flex-direction: column; gap: 4px; }
   .bio h3 { font-size: 21px; }
   .role { font-size: 14px; font-weight: 600; color: var(--leaf); }
@@ -67,6 +67,6 @@ const milestones = [
     .m:last-child .line { display: block; background: var(--line); }
     .txt { padding: 0; }
     .founder { margin-top: 48px; padding: 28px; flex-direction: row; align-items: center; gap: 28px; }
-    .photo { width: 112px; height: 112px; border-radius: 56px; flex: 0 0 auto; }
+    .photo { width: 112px; height: 112px; border-radius: 56px; flex: 0 0 auto; font-size: 38px; }
   }
 </style>
